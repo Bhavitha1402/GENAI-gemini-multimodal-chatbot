@@ -1,0 +1,22 @@
+[project]
+name = "genai-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Bhavitha1402", email = "bhavithachatharasupalli@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "google-generativeai>=0.8.6",
+    "gtts>=2.5.4",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+genai-chatbot = "genai_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
